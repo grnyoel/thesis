@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" fill="none">
+  <rect width="520" height="240" fill="#F8F3EA"/>
+  <rect x="8" y="8" width="504" height="224" stroke="#1C1B19" stroke-width="1.5"/>
+
+  <!-- Pulpit pedestal -->
+  <path d="M120 182 H400 L382 214 H138 L120 182 Z" fill="#E7E2D9" stroke="#1C1B19" stroke-width="2"/>
+  <rect x="110" y="172" width="300" height="10" fill="#F2EDE4" stroke="#1C1B19" stroke-width="1.5"/>
+
+  <!-- Open Bible pages -->
+  <path d="M144 166 C144 166 196 150 260 166 C324 150 376 166 376 166 V72 C376 72 324 56 260 74 C196 56 144 72 144 72 V166 Z" fill="#FEF9F0" stroke="#1C1B19" stroke-width="2"/>
+  <path d="M134 172 H386 V164 C386 164 328 152 260 168 C192 152 134 164 134 164 V172 Z" fill="#32302E" stroke="#1C1B19" stroke-width="1.5"/>
+  <line x1="260" y1="74" x2="260" y2="168" stroke="#1C1B19" stroke-width="2"/>
+
+  <!-- Printed lines left page -->
+  <line x1="164" y1="92" x2="242" y2="92" stroke="#494740" stroke-width="1.5"/>
+  <line x1="164" y1="106" x2="242" y2="106" stroke="#76736C" stroke-width="1.2"/>
+  <line x1="164" y1="118" x2="236" y2="118" stroke="#76736C" stroke-width="1.2"/>
+  <line x1="164" y1="130" x2="242" y2="130" stroke="#76736C" stroke-width="1.2"/>
+  <line x1="164" y1="142" x2="226" y2="142" stroke="#76736C" stroke-width="1.2"/>
+
+  <!-- Printed lines right page -->
+  <line x1="278" y1="92" x2="356" y2="92" stroke="#494740" stroke-width="1.5"/>
+  <line x1="278" y1="106" x2="356" y2="106" stroke="#76736C" stroke-width="1.2"/>
+  <line x1="278" y1="118" x2="350" y2="118" stroke="#76736C" stroke-width="1.2"/>
+  <line x1="278" y1="130" x2="356" y2="130" stroke="#76736C" stroke-width="1.2"/>
+  <line x1="278" y1="142" x2="338" y2="142" stroke="#76736C" stroke-width="1.2"/>
+
+  <!-- Bookmark ribbon -->
+  <path d="M260 168 L266 198 L260 192 L254 198 Z" fill="#1F5132" stroke="#1C1B19" stroke-width="1"/>
+
+  <!-- Subtle radiant lines above -->
+  <line x1="260" y1="22" x2="260" y2="46" stroke="#1C1B19" stroke-width="1.5"/>
+  <line x1="234" y1="28" x2="244" y2="48" stroke="#76736C" stroke-width="1.2"/>
+  <line x1="286" y1="28" x2="276" y2="48" stroke="#76736C" stroke-width="1.2"/>
+</svg>
